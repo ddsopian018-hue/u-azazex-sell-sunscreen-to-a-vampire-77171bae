@@ -1,13 +1,19 @@
-"""Sell Sunscreen to a Vampire — entry program.
+"""Sell Sunscreen to a Vampire — entry program, v2.
 
 Writes the single selling line to entry.txt inside MAKEFUN_OUTPUT_DIR.
 Pure stdlib, no network, no absolute paths.
+
+v2 hinge (replaces the v1 wedding/hearse default, round 1: 45.95%):
+escalation through one ordinary daylight day, then a reversal — the
+sun, not the vampire, is the one left with a grievance. One number
+that matters ($9), three countable errands, punch on the last beat.
+The line is 172 characters, inside the 1-199 gate, one sentence.
 """
 
 import os
 import sys
 
-LINE = "Six centuries as a vampire, and your daughter's outdoor wedding is at noon — one bottle of our sunscreen, SPF 100, walks you down the aisle instead of watching her marry from the hearse."
+LINE = "Six hundred years avoiding daylight, then one $9 bottle got me through a school run, a dentist appointment and the post-office queue \u2014 the sun has filed a formal complaint."
 
 
 def main():
